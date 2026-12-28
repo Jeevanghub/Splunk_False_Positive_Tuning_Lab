@@ -1,12 +1,12 @@
 _time,index,EventCode,src_ip,dest_ip,dest_port,user,host,action,Group_Name,Subject_Account_Name,Target_Account_Name,New_Process_Name,Process_Command_Line,Task_Name,Task_Content,Note
-2026-12-28T09:00:05Z,windows,4625,10.0.10.5,10.0.1.20,445,WORKSTATION01$,DC-01,failure,,,,,,,False Positive - Authorized Nessus scanner hitting machine account
-2026-12-28T09:01:12Z,windows,4625,10.0.50.14,10.0.1.20,445,rahul.k,DC-01,failure,,,,,,,False Positive - Single mistyped password
-2026-12-28T09:05:01Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,True Positive - Brute-force attempt 1/6
-2026-12-28T09:05:18Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,True Positive - Brute-force attempt 2/6
-2026-12-28T09:05:35Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,True Positive - Brute-force attempt 3/6
-2026-12-28T09:05:50Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,True Positive - Brute-force attempt 4/6
-2026-12-28T09:06:04Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,True Positive - Brute-force attempt 5/6
-2026-12-28T09:06:19Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,True Positive - Brute-force attempt 6/6
+2026-12-28T09:00:05Z,windows,4625,10.0.10.5,10.0.1.20,445,WORKSTATION01$,DC-01,failure,,,,,,,,False Positive - Authorized Nessus scanner hitting machine account
+2026-12-28T09:01:12Z,windows,4625,10.0.50.14,10.0.1.20,445,rahul.k,DC-01,failure,,,,,,,,False Positive - Single mistyped password
+2026-12-28T09:05:01Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,,True Positive - Brute-force attempt 1/6
+2026-12-28T09:05:18Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,,True Positive - Brute-force attempt 2/6
+2026-12-28T09:05:35Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,,True Positive - Brute-force attempt 3/6
+2026-12-28T09:05:50Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,,True Positive - Brute-force attempt 4/6
+2026-12-28T09:06:04Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,,True Positive - Brute-force attempt 5/6
+2026-12-28T09:06:19Z,windows,4625,185.220.101.4,10.0.1.20,3389,admin,DC-01,failure,,,,,,,,True Positive - Brute-force attempt 6/6
 2026-12-28T09:15:00Z,windows,4688,10.0.2.15,,,svc_sccm,WKS-104,allowed,,,,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,"powershell.exe -File C:\Program Files\SCCM\UpdateCheck.ps1",,,False Positive - Signed IT script
 2026-12-28T09:22:41Z,windows,4688,10.0.2.88,,,priya.s,WKS-209,allowed,,,,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,"powershell.exe -w hidden -enc JABjAD0ATgBlAHcALQBPAGIAagBlAGMAdAA=",,,True Positive - Encoded hidden PowerShell
 2026-12-28T09:30:10Z,windows,4728,10.0.1.5,,,svc_iam_sync,DC-01,success,Domain Admins,svc_iam_sync,new_admin_01,,,,,False Positive - Approved IAM sync
@@ -14,7 +14,29 @@ _time,index,EventCode,src_ip,dest_ip,dest_port,user,host,action,Group_Name,Subje
 2026-12-28T10:00:00Z,windows,4698,10.0.2.40,,,SYSTEM,WKS-112,success,,,,,,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,"C:\Windows\system32\usoclient.exe",False Positive - Benign Windows update
 2026-12-28T10:11:27Z,windows,4698,10.0.2.77,,,arjun.m,WKS-188,success,,,,,,\UpdaterCheck,"C:\Users\Public\updater.ps1",True Positive - Persistence from Public folder
 2026-12-28T10:20:00Z,firewall,,10.0.20.10,10.0.1.50,80,,,blocked,,,,,,,,False Positive - Internal monitoring host (PRTG)
-2026-12-28T10:25:00Z,firewall,,10.0.3.44,10.0.1.50,22,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
-2026-12-28T10:25:02Z,firewall,,10.0.3.44,10.0.1.50,23,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
-2026-12-28T10:25:05Z,firewall,,10.0.3.44,10.0.1.50,445,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
-2026-12-28T10:25:08Z,firewall,,10.0.3.44,10.0.1.50,3389,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:00Z,firewall,,10.0.3.44,10.0.1.50,21,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:02Z,firewall,,10.0.3.44,10.0.1.50,22,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:04Z,firewall,,10.0.3.44,10.0.1.50,23,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:06Z,firewall,,10.0.3.44,10.0.1.50,25,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:08Z,firewall,,10.0.3.44,10.0.1.50,53,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:10Z,firewall,,10.0.3.44,10.0.1.50,80,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:12Z,firewall,,10.0.3.44,10.0.1.50,110,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:14Z,firewall,,10.0.3.44,10.0.1.50,111,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:16Z,firewall,,10.0.3.44,10.0.1.50,135,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:18Z,firewall,,10.0.3.44,10.0.1.50,139,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:20Z,firewall,,10.0.3.44,10.0.1.50,143,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:22Z,firewall,,10.0.3.44,10.0.1.50,389,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:24Z,firewall,,10.0.3.44,10.0.1.50,443,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:26Z,firewall,,10.0.3.44,10.0.1.50,445,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:28Z,firewall,,10.0.3.44,10.0.1.50,587,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:30Z,firewall,,10.0.3.44,10.0.1.50,993,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:32Z,firewall,,10.0.3.44,10.0.1.50,995,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:34Z,firewall,,10.0.3.44,10.0.1.50,1433,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:36Z,firewall,,10.0.3.44,10.0.1.50,1521,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:38Z,firewall,,10.0.3.44,10.0.1.50,3306,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:40Z,firewall,,10.0.3.44,10.0.1.50,3389,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:42Z,firewall,,10.0.3.44,10.0.1.50,5432,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:44Z,firewall,,10.0.3.44,10.0.1.50,5900,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:46Z,firewall,,10.0.3.44,10.0.1.50,6379,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:48Z,firewall,,10.0.3.44,10.0.1.50,8080,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
+2026-12-28T10:25:50Z,firewall,,10.0.3.44,10.0.1.50,8443,,,blocked,,,,,,,,True Positive - Suspicious internal port scan
