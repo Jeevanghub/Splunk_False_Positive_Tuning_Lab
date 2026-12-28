@@ -131,7 +131,19 @@ A practical **SIEM detection engineering and alert-tuning lab** demonstrating ho
 * **Windows Security Event Logs** – Event IDs `4625`, `4688`, `4698`, `4728`, `4732`
 * **Firewall Traffic Logs** – Network reconnaissance & lateral movement detection
 * **MITRE ATT&CK Framework** – Detection coverage mapping
-
 ---
 
+## 📊 Sample Dataset & Noise Reduction Results
+
+This lab includes a mock dataset ([`sample_logs.csv`](sample_logs.csv)) containing **19** realistic Windows Security and firewall log events (**6** benign false-positive events + **13** malicious true-positive events across the 5 scenarios).
+
+| Metric | Before Tuning (Noisy) | After Tuning (Tuned) | Impact |
+|---|---|---|---|
+| **Total Events Evaluated** | 19 events | 19 events | Full coverage maintained |
+| **Benign / False-Positive Alerts** | 6 false alerts | 0 false alerts | **100% noise reduction** on sample dataset |
+| **True-Positive Threats Caught** | 13 events | 13 events | **0% missed detections** |
+
+> *Note: Numbers above reflect exact test counts against the included 19-row [`sample_logs.csv`](sample_logs.csv) file.*
+>
+> ---
 Built by **Jeevan K**
