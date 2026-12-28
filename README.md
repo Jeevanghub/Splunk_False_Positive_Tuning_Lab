@@ -155,7 +155,7 @@ This lab includes a mock dataset ([`sample_logs.csv`](sample_logs.csv)) containi
 ![Splunk Data Imported](data_imported.png)
 
 ### 2. Before Tuning (Noisy Port Scan Query — 27 Rows)
-![Before Tuning Results](before_tuning.png)
+![Before Tuning Results](brfore_tuning.png)
 
 ### 3. After Tuning (High-Fidelity Alert — 26 Unique Ports Triggered)
 ![After Tuning Results](after_tuning.png)
