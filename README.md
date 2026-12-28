@@ -133,17 +133,34 @@ A practical **SIEM detection engineering and alert-tuning lab** demonstrating ho
 * **MITRE ATT&CK Framework** – Detection coverage mapping
 ---
 
-## 📊 Sample Dataset & Noise Reduction Results
+---
 
-This lab includes a mock dataset ([`sample_logs.csv`](sample_logs.csv)) containing **19** realistic Windows Security and firewall log events (**6** benign false-positive events + **13** malicious true-positive events across the 5 scenarios).
+## 📊 Sample Dataset & Verified Splunk Cloud Results
+
+This lab includes a mock dataset ([`sample_logs.csv`](sample_logs.csv)) containing **41** realistic Windows Security and firewall log events (**6** benign false-positive events + **35** malicious true-positive events across the 5 scenarios, including **26** unique blocked destination ports within a 2-minute window for T1046).
 
 | Metric | Before Tuning (Noisy) | After Tuning (Tuned) | Impact |
 |---|---|---|---|
-| **Total Events Evaluated** | 19 events | 19 events | Full coverage maintained |
+| **Total Events Evaluated** | 41 events | 41 events | Full coverage maintained |
 | **Benign / False-Positive Alerts** | 6 false alerts | 0 false alerts | **100% noise reduction** on sample dataset |
-| **True-Positive Threats Caught** | 13 events | 13 events | **0% missed detections** |
+| **True-Positive Threats Caught** | 35 events | 35 events (port scan triggers at `26` unique ports) | **0% missed detections** |
 
-> *Note: Numbers above reflect exact test counts against the included 19-row [`sample_logs.csv`](sample_logs.csv) file.*
->
+> *Note: Numbers above reflect exact test counts against the included 41-row [`sample_logs.csv`](sample_logs.csv) file verified in Splunk Cloud.*
+
+---
+
+## 🖼️ Splunk Cloud Proof of Work
+
+### 1. Data Imported (`sample_logs.csv`)
+![Splunk Data Imported](data_imported.png)
+
+### 2. Before Tuning (Noisy Port Scan Query — 27 Rows)
+![Before Tuning Results](before_tuning.png)
+
+### 3. After Tuning (High-Fidelity Alert — 26 Unique Ports Triggered)
+![After Tuning Results](after_tuning.png)
+
+### 4. Saved Scheduled Alert (`SOC - Internal Port Scan Detected (T1046)`)
+![Triggered Alert Configuration](alert_triggered.png)
 > ---
 Built by **Jeevan K**
